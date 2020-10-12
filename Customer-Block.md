@@ -1,5 +1,3 @@
-# Customer Block
-
 ## Installation
 
 To download the module by composer, execute this code bellow.
